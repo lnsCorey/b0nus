@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lnscorey.github.io/b0nus",
+  "did": "did:web:lnscorey.github.io:b0nus",
+  "updatedAt": "2026-12-07T18:38:21.101Z",
+  "endpoints": {
+    "did": "/.well-known/did.json",
+    "profile": "/api/profile.json",
+    "albums": "/api/albums.json",
+    "items": "/api/items.json",
+    "connections": "/api/connections.json"
+  },
+  "stats": {
+    "albumCount": 0,
+    "photoCount": 0,
+    "itemCount": 0,
+    "friendCount": 0,
+    "webringCount": 0
+  },
+  "documents": {
+    "did": {
+      "sha256": "4e50fdb585cadfddcbf26ce32f97435e99b3012b6311d357eb9c746d8b242090"
+    },
+    "profile": {
+      "sha256": "f25a0f26628530f3e4e2ee74fbce8bd1e511cb571e50a6fd06abc30de598ac23"
+    },
+    "albums": {
+      "sha256": "6415c153f1d36ff45ecc71b4abc33b4d82d9b019a6ef90418e282230611f22d3"
+    },
+    "items": {
+      "sha256": "f34611bad380ce15a774a56ca77fca31b0fd5059cd6751dc9c33166a10db319a"
+    },
+    "connections": {
+      "sha256": "c1c633cf9164808520b833ef003ff014801f968502bc55a81c018dda59de13ba"
+    }
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-07T18:38:21.101Z",
+    "verificationMethod": "did:web:lnscorey.github.io:b0nus#key-1",
+    "signatureValue": "gnJDgf7P9Hd2xxKsUHUPPvZd7MvW_HBHEZNTQOIqwkxWL-gFMIrziDQD9WHi8vMJL4TVRy-tBmKALu7GddvoBg"
+  }
+}

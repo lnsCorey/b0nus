@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lnscorey.github.io/b0nus",
+  "did": "did:web:lnscorey.github.io:b0nus",
+  "updatedAt": "2026-12-07T18:38:21.101Z",
+  "albums": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-07T18:38:21.101Z",
+    "verificationMethod": "did:web:lnscorey.github.io:b0nus#key-1",
+    "signatureValue": "APnL_5NpnRffCX9MM0afT_rW68K0UKJTUHcFi60vfEY2ZbtpDFwt5bYEqXqyhqn7QMFdvj-AOCtoBxIRpBipCg"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "id": "did:web:lnscorey.github.io:b0nus",
+  "alsoKnownAs": [
+    "at://lnscorey.github.io",
+    "https://lnscorey.github.io/b0nus"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:lnscorey.github.io:b0nus#key-1",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:lnscorey.github.io:b0nus",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAA8NL0IFQhd4kxbt7sFnaAUJfs/D49xEOnXOvk6YwyoE=\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "service": [
+    {
+      "id": "#webring",
+      "type": "WebringProfileService",
+      "serviceEndpoint": "https://lnscorey.github.io/b0nus/api/manifest.json"
+    },
+    {
+      "id": "#atproto_pds",
+      "type": "AtprotoPersonalDataServer",
+      "serviceEndpoint": "https://bsky.social"
+    }
+  ]
+}
